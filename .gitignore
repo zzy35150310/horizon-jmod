@@ -1,0 +1,10 @@
+# 编译产物
+build/
+horizon-jmod-api.jar
+jmods/*.jar
+native-staging/
+loader/target/
+loader/Cargo.lock
+
+# 自动生成的 Java 桥字节码（跑 ./build_jmod.sh 会重新生成）
+loader/src/bridge_classes.rs

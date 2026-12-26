@@ -1,0 +1,32 @@
+===== horizon_jmod 在游戏标准输出里的日志（horizon-ctl launch 打开存档 2026 捕获）=====
+[horizon_jmod][信息] 游戏工作目录（cwd）：/Users/zzy/Downloads/horizon-mc/game
+[horizon_jmod][信息] Java 模组文件夹：/Users/zzy/Downloads/horizon-mc/game/jmods
+[horizon_jmod][信息] JVM 已启动（JDK：/Users/zzy/Downloads/horizon-mc/game/jdk，libjvm：/Users/zzy/Downloads/horizon-mc/game/jdk/lib/server/libjvm.dylib）
+[horizon_jmod][Java 信息] HelloMod：Java 模组被加载了！
+[horizon_jmod][信息] 已加载 Java 模组：hello v0.1.0（/Users/zzy/Downloads/horizon-mc/game/jmods/hello.jar）
+[horizon_jmod][信息] Java 模组加载完成，共 1 个
+[horizon_jmod][Java 信息] HelloMod：服务器已启动
+[horizon_jmod][Java 信息] HelloMod：玩家 Player03824 进入了游戏（当前 1 人）
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 100 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 200 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 300 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 400 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 500 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 600 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 700 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器已经跑了 800 个 tick
+[horizon_jmod][Java 信息] HelloMod：服务器要关闭了，再见
+[horizon_jmod][Java 信息] HelloMod：玩家 Player03824 离开了游戏
+
+===== 同一个输出流里由 Java 模组 broadcast 写入的行 =====
+[Hello Java Mod] Java 语言模组加载成功！
+
+===== horizon-ctl messages（玩家聊天栏收到的 Java 模组 tell 消息）=====
+{"chat":["欢迎 Player03824！这条消息来自 Java 模组"]}
+
+===== 离线服（horizon-server）日志里 Java 模组的输出 =====
+[17:48:42] [Server thread/INFO]: [Hello Java Mod] Java 语言模组加载成功！
+[17:49:02] [Server thread/INFO]: PlayerTest[/127.0.0.1:49998] logged in with entity id 1 at (-1.5, 113.0, 1.5)
+[17:49:02] [Server thread/INFO]: System chat: PlayerTest joined the game
+[17:49:14] [Server thread/INFO]: PlayerTest lost connection: Disconnected
+[17:49:14] [Server thread/INFO]: System chat: PlayerTest left the game
